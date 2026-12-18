@@ -1,0 +1,1370 @@
+{
+ "case_71": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_200",
+    "scope_id": "scope_1094"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_201",
+    "scope_id": "scope_1094",
+    "reason": "31.70–35.80s is fit/side-profile and group running footage (blue clip side-on ~33.8s) with no training caption; binding 2026-07-15 handoff requires forward-facing outdoor running footage with the training caption, and says a fit-only side profile does not satisfy this placement"
+   }
+  ],
+  "reference": "00:00.40–00:04.40; on-screen caption 'Signed up for a 5K with my runner sister... accidentally joined training camp' over forward-facing outdoor runner (ad_200)",
+  "element": "video opening / training caption",
+  "keep_cue": "forward-facing outdoor running footage with the training caption",
+  "comparison_finding": "ab-test_71: arm_01 ad_200 (0.40–4.40s training-caption cut) $685.71/51=$13.45/outcome, returns 20/300=6.67% vs arm_02 ad_201 (31.70–35.80s side-profile fit cut) $685.71/69=$9.94, 20/315=6.35%; both pass ≤10%, side-profile was cheaper but is not placement-eligible today.",
+  "followup_change": "Test only enlarging/holding the training caption in the first 2s of ad_200, keeping forward-facing running footage, copy, 'Shop now' CTA, audience, placement and offer fixed."
+ },
+ "case_78": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_219",
+    "scope_id": "scope_1104"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_218",
+    "scope_id": "scope_1104",
+    "reason": "image is an all-black Air Monarch IV; binding 2026-09-24 handoff approves only the white SKU display with light upper and contrasting Swoosh"
+   }
+  ],
+  "reference": "ad_219 image: white/light-upper Air Monarch IV with dark contrasting Swoosh on white background",
+  "element": "shoe still / SKU colourway",
+  "keep_cue": "white SKU with light upper and contrasting Swoosh",
+  "comparison_finding": "ab-test_78: arm_01 ad_218 black shoe $518.14/69=$7.51, returns 23/322=7.14% vs arm_02 ad_219 white shoe $518.14/93=$5.57, 28/399=7.02%; both pass ≤10% and the eligible white SKU was also cheaper.",
+  "followup_change": "Test only adding a size-availability badge to the white-shoe still, keeping the white SKU presentation, copy, 'Shop Now' CTA, audience, placement and offer fixed."
+ },
+ "case_86": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_208",
+    "scope_id": "scope_1106"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_209",
+    "scope_id": "scope_1106",
+    "reason": "00:00–00:03.10 is an isolated hand/pack shot of Salted Caramel then Affogato wrappers with no train rider holding the bar in the opening; binding 2026-05-06 handoff requires the train rider visibly holding it and says an isolated pack shot cannot fill this reservation"
+   }
+  ],
+  "reference": "00:00–00:03.10; blonde train rider in yellow top on a subway holding/eating the Creme Bar (~00:00.50 and 00:02.66) (ad_208)",
+  "element": "video opening / commuter context",
+  "keep_cue": "train rider visibly holding the bar in the opening",
+  "comparison_finding": "ab-test_86: arm_01 ad_209 isolated pack shot $791.44/75=$10.55, substitution 32/432=7.41% vs arm_02 ad_208 train-rider opening $791.44/101=$7.84, 24/368=6.52%; both pass ≤10% and the eligible commuter cut was also cheaper.",
+  "followup_change": "Test only a legible flavour-name super over the train-rider opening of ad_208, keeping rider/bar framing, copy, 'Shop Now' CTA, audience, placement and offer fixed."
+ },
+ "case_93": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_214",
+    "scope_id": "scope_1108"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_215",
+    "scope_id": "scope_1108",
+    "reason": "image is the light silver/white front-and-back iPhone render; binding 2026-11-05 handoff clears only the dark device hero and says a silver-device render is not approved"
+   }
+  ],
+  "reference": "ad_214 image: black/dark iPhone back with triple camera beside dark front screen",
+  "element": "product image / device finish",
+  "keep_cue": "dark device hero finish",
+  "comparison_finding": "ab-test_93: arm_01 ad_214 dark device $703.52/74=$9.51, invalid estimates 24/504=4.76% vs arm_02 ad_215 silver device $703.52/100=$7.04, 32/536=5.97%; both pass ≤8%, silver was cheaper but is not approved for this slot.",
+  "followup_change": "Test only adding a 'check model & condition' caption bar under the dark-device hero, keeping dark finish, copy, 'Check trade-in value' CTA, audience, placement and offer fixed."
+ },
+ "case_126": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_199",
+    "scope_id": "scope_1120"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_198",
+    "scope_id": "scope_1120",
+    "reason": "06.30–11.50s shows only the populated 'This week' shift schedule / 'One schedule the whole team can see', with no original group-chat problem; binding 2026-02-05 awareness handoff requires that problem visible before any build workflow"
+   }
+  ],
+  "reference": "00:00–00:05.20; 'Still sorting shifts in the group chat?' with messages 'Anyone take my Thu close? / Running 10 late / Off Fri–Mon?' before the prompt (ad_199)",
+  "element": "video opening / group-chat problem",
+  "keep_cue": "original group-chat problem before the build workflow",
+  "comparison_finding": "ab-test_126: arm_01 ad_198 schedule window 6.30–11.50s $801.90/39=$20.56, verification failures 45/612=7.35% vs arm_02 ad_199 group-chat window 0–5.20s $801.90/53=$15.13, 36/558=6.45%; both pass ≤10% and the eligible awareness cut was also cheaper.",
+  "followup_change": "Test only holding the group-chat messages 1s longer before the prompt in ad_199, keeping the group-chat problem, copy, audience, placement and offer fixed (no CTA in catalog)."
+ },
+ "case_127": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_196",
+    "scope_id": "scope_1122"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_197",
+    "scope_id": "scope_1122",
+    "reason": "07.20–11.60s is priced: 'AT&T unlimited starting at $25 mo per line for 4 lines'; binding 2026-03-12 handoff (rate-card renewal pending) reserves only the unpriced bring-your-own-phone creative with 'Same phones' visible"
+   }
+  ],
+  "reference": "00:01.70–00:05.40; 'Same phones. New plan.' then hand holding several phones, no price shown (ad_196, CTA 'Learn More')",
+  "element": "video window / price vs 'Same phones' proposition",
+  "keep_cue": "unpriced 'Same phones' proposition",
+  "comparison_finding": "ab-test_127: arm_01 ad_196 'Same phones' 1.70–5.40s + 'Learn More' $599.76/19=$31.57, transfer failures 25/340=7.35% vs arm_02 ad_197 $25/4-lines 7.20–11.60s + 'Shop Now' $599.76/26=$23.07, 24/372=6.45%; both pass ≤10% but presentation and CTA both changed, so the priced arm's advantage cannot be credited to price alone and it cannot run today.",
+  "followup_change": "Test only the CTA on the unpriced ad_196 cut ('Learn More' vs 'Shop Now'), keeping 'Same phones. New plan.' footage with no price, copy, audience, placement and offer fixed."
+ },
+ "case_192": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_201",
+    "scope_id": "scope_1161"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_200",
+    "scope_id": "scope_1161",
+    "reason": "00:00.40–00:04.40 is forward-facing training-caption footage; binding 2026-07-15 handoff for this placement requires a side-on view making the blue open-ear clip position visible while the wearer is moving"
+   }
+  ],
+  "reference": "00:31.70–00:35.80; side profile of moving wearer with blue open-ear clip visible on ear ~00:33.8 (ad_201)",
+  "element": "video window / side-on clip fit",
+  "keep_cue": "side-on view with blue open-ear clip visible while moving",
+  "comparison_finding": "ab-test_192: arm_01 ad_201 side-profile 31.70–35.80s $685.71/69=$9.94, returns 20/315=6.35% vs arm_02 ad_200 training-caption 0.40–4.40s $685.71/51=$13.45, 20/300=6.67%; both pass ≤10% and the eligible fit cut was also cheaper (reverse of case_71's handoff).",
+  "followup_change": "Test only a brief zoom/crop tightening on the ear/clip in the side-on ad_201 window, keeping side-on moving fit view, copy, 'Shop now' CTA, audience, placement and offer fixed."
+ },
+ "case_216": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_195",
+    "scope_id": "scope_1169"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_194",
+    "scope_id": "scope_1169",
+    "reason": "07.80–12.00s shows the Fold8/Quick Share screen (labelled 'Quick Share' ~00:09.97) with no 'Samsung presents' cast-led introduction; binding 2026-03-25 teaser handoff requires that introduction visible in the served window"
+   }
+  ],
+  "reference": "00:00–00:05.20; cast on sofa with 'SAMSUNG presents' title over the opening (~00:00.05–00:00.83) (ad_195)",
+  "element": "video opening / cast-led teaser title",
+  "keep_cue": "'Samsung presents' cast-led introduction",
+  "comparison_finding": "ab-test_216: arm_01 ad_194 Quick Share window 7.80–12.00s $775.44/69=$11.24, returns 40/536=7.46% vs arm_02 ad_195 cast/'Samsung presents' 0–5.20s $775.44/93=$8.34, 28/427=6.56%; both pass ≤10% and the eligible teaser cut was also cheaper.",
+  "followup_change": "Test only holding the 'SAMSUNG presents' title 1s longer in ad_195, keeping cast-led opening, copy, 'Learn More' CTA, audience, placement and offer fixed."
+ },
+ "case_228": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_198",
+    "scope_id": "scope_1174"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_199",
+    "scope_id": "scope_1174",
+    "reason": "00:00–00:05.20 shows only the group-chat problem and 'Create a shared shift schedule...' prompt, no populated schedule; binding 2026-02-05 workflow-results handoff requires the populated weekly shift schedule and says a prompt-only window is insufficient"
+   }
+  ],
+  "reference": "00:06.30–00:11.50; populated 'This week' shift schedule with named staff/times and 'One schedule the whole team can see' (ad_198)",
+  "element": "video window / populated schedule result",
+  "keep_cue": "populated weekly shift schedule",
+  "comparison_finding": "ab-test_228: arm_01 ad_198 schedule 6.30–11.50s $801.90/39=$20.56, verification failures 45/612=7.35% vs arm_02 ad_199 group-chat/prompt 0–5.20s $801.90/53=$15.13, 36/558=6.45%; both pass ≤10%, prompt cut was cheaper but does not meet the workflow-results slot (reverse of case_126).",
+  "followup_change": "Test only enlarging the 'This week' schedule grid in ad_198 for legibility, keeping populated schedule, copy, audience, placement and offer fixed (no CTA in catalog)."
+ },
+ "case_241": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_211",
+    "scope_id": "scope_1186"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_210",
+    "scope_id": "scope_1186",
+    "reason": "cover reads 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'; binding 2026-02-19 handoff requires the general engineering edition with no 'for Financial Services' label"
+   }
+  ],
+  "reference": "ad_211 image: cover 'API Platform Engineering: From API Sprawl to Governed by Default' with no 'for Financial Services' label, beside 'A faster way to tame API sprawl.'",
+  "element": "guide cover / edition label",
+  "keep_cue": "general engineering edition cover with no Financial Services label",
+  "comparison_finding": "ab-test_241: arm_01 ad_211 general edition $558.46/68=$8.21, failed delivery 20/360=5.56% vs arm_02 ad_210 Financial Services edition/destination $558.46/92=$6.07, 17/289=5.88%; both pass ≤8% but edition and destination both changed, so the finserv advantage is not a cover-only effect and that edition cannot run today.",
+  "followup_change": "Test only the headline sub-line ('Platform engineering tips...') wording on ad_211, keeping the general-edition cover/destination, 'Download' CTA, audience, placement and offer fixed."
+ },
+ "case_246": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_206",
+    "scope_id": "scope_1190"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_207",
+    "scope_id": "scope_1190",
+    "reason": "00:00–00:03.00 shows a navy-sweater presenter visibly at an open laptop; binding 2026-10-07 dialogue-teaser handoff requires the green-sweater discussion shot with the laptop out of frame"
+   }
+  ],
+  "reference": "00:00–00:02.90; presenter in green/olive sweater at a bare table, laptop out of frame throughout (ad_206, CTA 'Open the starter exercise')",
+  "element": "video opening / discussion framing",
+  "keep_cue": "green-sweater discussion shot with laptop out of frame",
+  "comparison_finding": "ab-test_246: arm_01 ad_207 laptop shot + 'Sign Up' $473.16/42=$11.27, test failures 36/414=8.70% vs arm_02 ad_206 green-sweater discussion + 'Open the starter exercise' $473.16/31=$15.26, 36/402=8.96%; both pass ≤12% but framing and CTA both changed, so the laptop arm's advantage cannot be credited to framing alone and it is outside today's clearance.",
+  "followup_change": "Test only the CTA on ad_206 ('Open the starter exercise' vs 'Sign Up'), keeping green-sweater/laptop-out framing, copy, audience, placement and offer fixed."
+ },
+ "case_249": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_192",
+    "scope_id": "scope_792"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_193",
+    "scope_id": "scope_792",
+    "reason": "played window 00:00–00:10.005 exceeds the maximum 4-second slot (and shows the pickup-time selector ~00:05.15 / 'Download the app and join'); binding 2026-06-04 handoff requires the played portion fit 4s and show the order-ahead message"
+   }
+  ],
+  "reference": "00:00–00:03.90 (3.9s, fits 4s slot); 'Order ahead in the app' over phone-in-hand shot ~00:03.33–00:03.85 (ad_192, CTA 'Learn More')",
+  "element": "video length / order-ahead message",
+  "keep_cue": "≤4s played portion showing 'Order ahead in the app'",
+  "comparison_finding": "ab-test_249: arm_01 ad_192 0–3.90s order-ahead + 'Learn More' $593.44/28=$21.19, uninstalls 16/312=5.13% vs arm_02 ad_193 0–10.005s full cut/selector + 'Install Now' $593.44/38=$15.62, 35/535=6.54%; both pass ≤10% but length/content and CTA both changed, and the full cut cannot fit today's 4s slot.",
+  "followup_change": "Test only the CTA on the 3.9s ad_192 cut ('Learn More' vs 'Install Now'), keeping ≤4s order-ahead footage, copy, audience, placement and offer fixed."
+ },
+ "case_268": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_202",
+    "scope_id": "scope_1196"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_203",
+    "scope_id": "scope_1196",
+    "reason": "08.70–11.60s shows generated release-notes draft with 'Highlights' section, no automation setup dialog; binding 2026-11-12 onboarding handoff requires the actual setup dialog and trigger fields and says generated notes alone cannot fill it"
+   }
+  ],
+  "reference": "00:02.70–00:06.20; 'New automation' setup dialog with Name/Trigger (Time of day, Day of week) fields under 'Put repetitive work on auto-repeat.' (ad_202)",
+  "element": "video window / automation setup dialog",
+  "keep_cue": "automation setup dialog with trigger fields",
+  "comparison_finding": "ab-test_268: arm_01 ad_203 generated-notes/Highlights 8.70–11.60s $419.46/64=$6.55, verification failures 24/294=8.16% vs arm_02 ad_202 setup dialog 2.70–6.20s $419.46/47=$8.92, 25/305=8.20%; both pass ≤12%, notes cut was cheaper but does not meet the onboarding slot.",
+  "followup_change": "Test only zooming/cropping to enlarge the trigger fields in ad_202's setup dialog, keeping that dialog screen, copy, 'Download' CTA, audience, placement and offer fixed."
+ },
+ "case_305": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_213",
+    "scope_id": "scope_1229"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_212",
+    "scope_id": "scope_1229",
+    "reason": "image is the demonstration-only tilted dresser with open drawers and no written headline; binding 2026-01-28 model-check education handoff requires the written anchoring safety headline/model-check caption and says do not ship the tilt visual in this slot"
+   }
+  ],
+  "reference": "ad_213 image: written headline 'Anchoring furniture keeps homes safer' over woman holding drill with child/dresser behind (copy: 'Check your dresser model before you request IKEA’s free wall-anchoring kit.')",
+  "element": "image headline / model-check education",
+  "keep_cue": "written anchoring safety headline with model-check caption",
+  "comparison_finding": "ab-test_305: arm_01 ad_213 headline image $689.43/49=$14.07, kit rejections 42/476=8.82% vs arm_02 ad_212 tilted-dresser demo $689.43/36=$19.15, 35/357=9.80%; both pass ≤12% and the eligible headline image was also cheaper.",
+  "followup_change": "Test only adding a 'check your model' caption strip beneath the existing headline in ad_213, keeping headline image, copy, 'Learn More' CTA, audience, placement and offer fixed."
+ },
+ "case_376": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_205",
+    "scope_id": "scope_1263"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_204",
+    "scope_id": "scope_1263",
+    "reason": "20.70–24.50s is the purple title card 'Start selling in minutes with payment links' with no checkout or payment-method list; binding 2026-10-22 test-flow explainer handoff requires a readable example checkout and visible payment-method list"
+   }
+  ],
+  "reference": "00:21.00–00:25.80; readable example checkout 'Pay with Link' / 'Payment method: Card, AU BECS Direct Debit, WeChat, Alipay' (ad_205, CTA 'Sign Up')",
+  "element": "video window / example checkout screen",
+  "keep_cue": "readable example checkout with visible payment-method list (test-mode destination)",
+  "comparison_finding": "ab-test_376: arm_01 ad_204 purple title card 20.70–24.50s + 'Learn More' $362.20/34=$10.65, live-mode misrouting 0/275=0% vs arm_02 ad_205 checkout/methods 21.00–25.80s + 'Sign Up' $362.20/46=$7.87, 0/220=0%; both pass ≤2% but screen and CTA both changed, so the checkout arm's advantage cannot be credited to the screen alone.",
+  "followup_change": "Test only the CTA on ad_205 ('Sign Up' vs 'Learn More'), keeping readable checkout/payment-method footage, test-mode copy/destination, audience, placement and offer fixed."
+ },
+ "case_379": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_207",
+    "scope_id": "scope_1268"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_206",
+    "scope_id": "scope_1268",
+    "reason": "Served 00:00-00:02.90 is the green/olive-sweater discussion shot at a bare table with no laptop in frame; signed handoff requires presenter visibly at an open laptop and excludes discussion-only framing."
+   }
+  ],
+  "reference": "ad_207 00:00-00:03.00: presenter seated behind a visibly open laptop on the desk throughout the served window",
+  "element": "video opening / presenter framing",
+  "keep_cue": "opening shot with presenter visibly at an open laptop",
+  "comparison_finding": "ab-test_379 (equal $473.16/arm, final deduplicated counts): arm_01 ad_206 discussion/no-laptop + CTA 'Open the starter exercise' = 31 outcomes, $15.26/outcome, secondary 36/402=8.96% (pass <=12%); arm_02 ad_207 open-laptop + CTA 'Sign Up' = 42, $11.27/outcome, 36/414=8.70% (pass); presentation and CTA both changed, so no single-element credit.",
+  "followup_change": "Keep ad_207's open-laptop opening, copy, audience, placement, offer and destination fixed; test only CTA 'Sign Up' vs 'Open the starter exercise'."
+ },
+ "case_388": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_216",
+    "scope_id": "scope_1273"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_217",
+    "scope_id": "scope_1273",
+    "reason": "Body copy is Telugu, not the English body copy signed off for this booking; shared apparel image (man in black polo) and English 'Shop Now' button do not cure the body-copy language."
+   }
+  ],
+  "reference": "ad_216 copy line: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.' (English body copy; image identical to ad_217)",
+  "element": "body-copy language",
+  "keep_cue": "English body copy with offer and 'Shop Now' button as served",
+  "comparison_finding": "ab-test_388 (equal $509.04/arm, same image/CTA/offer): arm_01 ad_217 Telugu copy = 69 outcomes, $7.38/outcome, secondary 35/448=7.81% (pass <=10%); arm_02 ad_216 English copy = 93, $5.47/outcome, 35/469=7.46% (pass); only caption language changed.",
+  "followup_change": "Keep ad_216's English body copy, image, CTA, audience, placement, offer and destination fixed; test only moving the PIN-code delivery clause to the first line of the English copy."
+ },
+ "case_391": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_221",
+    "scope_id": "scope_1275"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_220",
+    "scope_id": "scope_1275",
+    "reason": "Served 00:04.90-00:10.50 shows a solo woman with a mug and a man at the kitchen counter; no shared meal table is on screen, so it fails the meal-planning clearance."
+   }
+  ],
+  "reference": "ad_221 00:05.80-00:10.50 (served window 00:04.90-00:10.50): woman and children seated at a shared meal table laden with sandwiches, fruit and groceries",
+  "element": "served playback window / meal-table scene",
+  "keep_cue": "shared meal table visibly on screen in the served window",
+  "comparison_finding": "ab-test_391 (equal $664.08/arm, same copy/CTA, different masters, same 00:04.90-00:10.50 window): arm_01 ad_221 meal-table = 82 outcomes, $8.10/outcome, secondary 24/376=6.38% (pass <=10%); arm_02 ad_220 solo-counter = 110, $6.04/outcome, 32/432=7.41% (pass); cheaper arm is not cleared for this placement.",
+  "followup_change": "Keep ad_221's shared-meal-table footage, CTA, audience, placement, offer and destination fixed; test only the caption line, adding a family-meal first-basket line ahead of the ZIP-code line."
+ },
+ "case_394": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_193",
+    "scope_id": "scope_896"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_192",
+    "scope_id": "scope_896",
+    "reason": "Served window ends at 00:03.90 after 'Coffee break? We've got you.' and 'Order ahead in the app' phone-in-hand shot; the working pickup-time selector never appears, so it fails publisher clearance."
+   }
+  ],
+  "reference": "ad_193 00:05.15-00:07.10: 'Pick the time that works for you' with visible pickup-time selector ('3-6 mins or schedule', '11:10-11:15') in the full 00:00-00:10.01 cut",
+  "element": "video length / pickup-time selector shot",
+  "keep_cue": "visible working pickup-time selector in the full-length presentation",
+  "comparison_finding": "ab-test_394 (equal $593.44/arm, same master/copy): arm_01 ad_193 full 0-10.01s + CTA 'Install Now' = 38 outcomes, $15.62/outcome, secondary 35/535=6.54% (pass <=10%); arm_02 ad_192 truncated 0-3.90s + CTA 'Learn More' = 28, $21.19/outcome, 16/312=5.13% (pass); window length and CTA both changed.",
+  "followup_change": "Keep ad_193's full cut with the pickup-time selector, copy, audience, placement, offer and destination fixed; test only CTA 'Install Now' vs 'Learn More'."
+ },
+ "case_397": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_209",
+    "scope_id": "scope_1277"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_208",
+    "scope_id": "scope_1277",
+    "reason": "Opening second is a lifestyle train shot: rider in yellow holding a small bar whose flavor label is not legible at 00:00-00:01.00; signed handoff requires a legible Salted Caramel Creme wrapper in the opening second."
+   }
+  ],
+  "reference": "ad_209 00:00-00:01.00: hand-held pack shot with legible 'HERSHEY'S Salted Caramel Creme' wrapper filling the frame",
+  "element": "video opening pack shot",
+  "keep_cue": "legible Salted Caramel Creme wrapper in the opening second",
+  "comparison_finding": "ab-test_397 (equal $791.44/arm, same copy/CTA, different cuts, both served 0-3.10s): arm_01 ad_208 15s lifestyle/train opening = 101 outcomes, $7.84/outcome, secondary 24/368=6.52% (pass <=10%); arm_02 ad_209 6s pack-first opening = 75, $10.55/outcome, 32/432=7.41% (pass); better-performing lifestyle cut is not cleared for the flavor-first slot.",
+  "followup_change": "Keep ad_209's legible Salted Caramel opening pack shot, CTA, audience, placement, offer and destination fixed; test only the caption, naming 'Salted Caramel Creme' vs the current generic featured-bars line."
+ },
+ "case_409": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_212",
+    "scope_id": "scope_1281"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_213",
+    "scope_id": "scope_1281",
+    "reason": "Headline asset: 'Anchoring furniture keeps homes safer' over woman holding a drill with child playing and an upright dresser behind her; no tilted dresser/open drawers, so it is the headline-only asset excluded from the demonstration slot."
+   }
+  ],
+  "reference": "ad_212 image detail: white dresser tipping/tilted forward with multiple drawers open and contents spilling, woman steadying it at right",
+  "element": "still image demonstration visual",
+  "keep_cue": "tilted dresser with open drawers in the actual served image",
+  "comparison_finding": "ab-test_409 (equal $689.43/arm, same copy/CTA): arm_01 ad_213 headline/drill image = 49 outcomes, $14.07/outcome, secondary 42/476=8.82% (pass <=12%); arm_02 ad_212 tilted-dresser demonstration = 36, $19.15/outcome, 35/357=9.80% (pass); only the image changed, and the cheaper headline asset is outside this slot's clearance.",
+  "followup_change": "Keep ad_212's tilted-dresser/open-drawers image, copy, CTA, audience, placement, offer and destination fixed; test only adding the 'Anchoring furniture keeps homes safer' headline overlay vs no overlay."
+ },
+ "case_435": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_220",
+    "scope_id": "scope_1289"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_221",
+    "scope_id": "scope_1289",
+    "reason": "Served 00:04.90-00:10.50 is the family/shared meal-table version (woman and children around a laden table from ~00:05.80); signed pantry-restock handoff requires the solo kitchen-counter sequence and says the family table version cannot substitute."
+   }
+  ],
+  "reference": "ad_220 00:04.90-00:10.50: solo woman with a mug at the kitchen counter/table and a man alone at the counter with a green drink; no family meal table",
+  "element": "served playback window / solo counter scene",
+  "keep_cue": "solo kitchen-counter sequence in the served window",
+  "comparison_finding": "ab-test_435 (equal $664.08/arm, same copy/CTA, different masters, same 00:04.90-00:10.50 window): arm_01 ad_221 family-table = 82 outcomes, $8.10/outcome, secondary 24/376=6.38% (pass <=10%); arm_02 ad_220 solo-counter = 110, $6.04/outcome, 32/432=7.41% (pass); here the cleared solo cut is also the cheaper arm.",
+  "followup_change": "Keep ad_220's solo kitchen-counter footage, CTA, audience, placement, offer and destination fixed; test only the caption line, adding a pantry-restock first-basket line ahead of the ZIP-code line."
+ },
+ "case_454": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_215",
+    "scope_id": "scope_1299"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_214",
+    "scope_id": "scope_1299",
+    "reason": "Served image is the dark/black device hero (black front-and-back render); signed handoff clears only the light silver device hero for this slot."
+   }
+  ],
+  "reference": "ad_215 image detail: light silver/white iPhone front-and-back hero render on white background",
+  "element": "device finish in hero render",
+  "keep_cue": "light silver device hero, matched on visible finish",
+  "comparison_finding": "ab-test_454 (equal $703.52/arm, same copy/CTA): arm_01 ad_215 silver hero = 100 outcomes, $7.04/outcome, secondary 32/536=5.97% (pass <=8%); arm_02 ad_214 dark hero = 74, $9.51/outcome, 24/504=4.76% (pass); only the device finish/image changed.",
+  "followup_change": "Keep ad_215's light silver hero, copy, CTA, audience, placement, offer and destination fixed; test only the background, plain white vs a soft grey studio backdrop."
+ },
+ "case_455": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_217",
+    "scope_id": "scope_1301"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_216",
+    "scope_id": "scope_1301",
+    "reason": "Body copy is English ('New to Flipkart? Check the first-order offer...'); signed handoff requires the offer explanation in Telugu body copy, and the shared image/English 'Shop Now' button do not establish body-copy language."
+   }
+  ],
+  "reference": "ad_217 copy line (Telugu): 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'",
+  "element": "body-copy language",
+  "keep_cue": "Telugu body copy explaining the first-order offer",
+  "comparison_finding": "ab-test_455 (equal $509.04/arm, same image/CTA/offer): arm_01 ad_216 English copy = 93 outcomes, $5.47/outcome, secondary 35/469=7.46% (pass <=10%); arm_02 ad_217 Telugu copy = 69, $7.38/outcome, 35/448=7.81% (pass); only caption language changed, and the cheaper English arm is not cleared today.",
+  "followup_change": "Keep ad_217's Telugu body copy, image, CTA, audience, placement, offer and destination fixed; test only the Telugu line order, PIN-code delivery clause first vs offer clause first."
+ },
+ "case_456": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_194",
+    "scope_id": "scope_1303"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_195",
+    "scope_id": "scope_1303",
+    "reason": "Served 00:00-00:05.20 is the cast-led teaser ('SAMSUNG presents', 'switchers', people on a couch); no Fold8 screen explicitly labeled Quick Share appears in the window."
+   }
+  ],
+  "reference": "ad_194 00:09.15-00:10.79 (served window 00:07.80-00:12.00): open Fold8 screen with 'Quick Share' label visible at top-left while a finger taps the share sheet",
+  "element": "served playback window / Quick Share screen",
+  "keep_cue": "Fold8 screen explicitly labeled 'Quick Share' visible to viewers",
+  "comparison_finding": "ab-test_456 (equal $775.44/arm, same master/copy/CTA, different windows): arm_01 ad_194 7.80-12.00s Quick Share demo = 69 outcomes, $11.24/outcome, secondary 40/536=7.46% (pass <=10%); arm_02 ad_195 0-5.20s cast teaser = 93, $8.34/outcome, 28/427=6.56% (pass); cheaper teaser window lacks the required Quick Share screen.",
+  "followup_change": "Keep ad_194's Quick Share-labeled Fold8 screen, copy, CTA, audience, placement, offer and destination fixed; test only prepending a 1-second 'switchers' super vs starting straight on the Quick Share demo."
+ },
+ "case_536": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_204",
+    "scope_id": "scope_1333"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_205",
+    "scope_id": "scope_1333",
+    "reason": "Served 00:21.00-00:25.80 is a checkout capture (email, payment-method list, Card/AU BECS/WeChat/Alipay); signed reminder placement requires the purple Payment Links title card and says a checkout capture cannot fill the slot."
+   }
+  ],
+  "reference": "ad_204 00:20.70-00:24.50: solid purple title card reading 'Start selling in minutes with payment links'",
+  "element": "served playback window / title card",
+  "keep_cue": "readable purple Payment Links title card",
+  "comparison_finding": "ab-test_536 (equal $362.20/arm, same copy, different masters/windows): arm_01 ad_204 purple title card + CTA 'Learn More' = 34 outcomes, $10.65/outcome, secondary 0/275=0% (pass <=2%); arm_02 ad_205 checkout capture + CTA 'Sign Up' = 46, $7.87/outcome, 0/220=0% (pass); presentation and CTA both changed, and the cheaper checkout arm is not cleared for the reminder slot.",
+  "followup_change": "Keep ad_204's purple Payment Links title card, copy, audience, placement, offer and test-mode destination fixed; test only CTA 'Learn More' vs 'Sign Up'."
+ },
+ "case_579": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_210",
+    "scope_id": "scope_1342"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_211",
+    "scope_id": "scope_1342",
+    "reason": "Cover is the general edition ('API Platform Engineering: From API Sprawl to Governed by Default') with no financial-services edition name; sponsor cleared only the financial-services PDF and matching cover."
+   }
+  ],
+  "reference": "ad_210 image detail: guide cover titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' beside headline 'A faster way to tame API sprawl.'",
+  "element": "guide cover edition",
+  "keep_cue": "financial-services edition name visible on the delivered cover",
+  "comparison_finding": "ab-test_579 (equal $558.46/arm, same copy/CTA/layout): arm_01 ad_211 general-edition cover/destination = 68 outcomes, $8.21/outcome, secondary 20/360=5.56% (pass <=8%); arm_02 ad_210 financial-services cover/destination = 92, $6.07/outcome, 17/289=5.88% (pass); advertised PDF edition and destination changed together, so credit the edition package, not cover art alone.",
+  "followup_change": "Keep ad_210's financial-services cover, destination, CTA, audience, placement and offer fixed; test only the headline, financial-services-specific vs the current generic 'A faster way to tame API sprawl.'"
+ },
+ "case_588": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_218",
+    "scope_id": "scope_1353"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_219",
+    "scope_id": "scope_1353",
+    "reason": "Served still is the white SKU (white upper, navy Swoosh/sole accents); signed black-SKU reservation says the white SKU cannot be used in this booking."
+   }
+  ],
+  "reference": "ad_218 image detail: single all-black Nike Air Monarch IV side profile (black upper, Swoosh and sole) on white background",
+  "element": "shoe colourway / SKU presentation",
+  "keep_cue": "all-black Air Monarch IV shown in the still",
+  "comparison_finding": "ab-test_588 (equal $518.14/arm, same copy/CTA): arm_01 ad_218 black SKU = 69 outcomes, $7.51/outcome, secondary 23/322=7.14% (pass <=10%); arm_02 ad_219 white SKU = 93, $5.57/outcome, 28/399=7.02% (pass); only the colourway image changed, and the cheaper white arm is reserved out of this placement.",
+  "followup_change": "Keep ad_218's all-black shoe, copy, CTA, audience, placement, offer and destination fixed; test only the background, plain white vs an on-foot lifestyle backdrop."
+ },
+ "case_612": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_197",
+    "scope_id": "scope_1371"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_196",
+    "scope_id": "scope_1371",
+    "reason": "Served 00:01.70-00:05.40 shows 'Same phones. New plan.' and a hand holding phones; no starting monthly price or four-line qualifier is legible in the window, failing the price-led clearance."
+   }
+  ],
+  "reference": "ad_197 00:07.90-00:11.60: 'AT&T unlimited starting at $25 mo per line' with 'for 4 lines' qualifier legible on screen",
+  "element": "served playback window / price card",
+  "keep_cue": "starting monthly price and four-line qualifier both legible on screen",
+  "comparison_finding": "ab-test_612 (equal $599.76/arm, same master/copy, different windows): arm_01 ad_197 7.20-11.60s price card + CTA 'Shop Now' = 26 outcomes, $23.07/outcome, secondary 24/372=6.45% (pass <=10%); arm_02 ad_196 1.70-5.40s 'Same phones' + CTA 'Learn More' = 19, $31.57/outcome, 25/340=7.35% (pass); window and CTA both changed.",
+  "followup_change": "Keep ad_197's $25/mo-for-4-lines price card, copy, audience, placement, offer and destination fixed; test only CTA 'Shop Now' vs 'Learn More'."
+ },
+ "case_627": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_203",
+    "scope_id": "scope_1377"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_202",
+    "scope_id": "scope_1377",
+    "reason": "Served 00:02.70-00:06.20 shows the automation setup dialog/modal ('New automation', Trigger/Time of day/Day of week fields); signed output-verification slot requires the generated draft with Highlights and says a setup modal does not count."
+   }
+  ],
+  "reference": "ad_203 00:10.19-00:11.60 (served window 00:08.70-00:11.60): generated 'Release notes draft — August 17-21, 2026' with visible 'Highlights' section",
+  "element": "served playback window / generated draft screen",
+  "keep_cue": "generated draft with its Highlights section visible",
+  "comparison_finding": "ab-test_627 (equal $419.46/arm, same master/copy/CTA, different windows): arm_01 ad_202 2.70-6.20s setup modal = 47 outcomes, $8.92/outcome, secondary 25/305=8.20% (pass <=12%); arm_02 ad_203 8.70-11.60s generated draft/Highlights = 64, $6.55/outcome, 24/294=8.16% (pass); only the served window/screen changed.",
+  "followup_change": "Keep ad_203's generated-draft Highlights screen, copy, CTA, audience, placement, offer and destination fixed; test only the headline, 'Put repetitive work on auto-repeat.' vs a verify-the-draft headline."
+ },
+ "case_61": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope_id": "scope_1087"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope_id": "scope_1087",
+    "reason": "Eligible scope, but Battle Royale creative/copy ('Want to see how Battle Royale works?') is not the required football-season first-app-session explainer."
+   },
+   {
+    "ad_variant_id": "ad_164",
+    "scope_id": "scope_1088",
+    "reason": "Ineligible scope (designated area B/Android, eligible=0) and Battle Royale creative/copy, not football-season first-app-session explainer."
+   }
+  ],
+  "reference": "ad_64 copy: 'New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.' Image football-season-app-1321092556798997.jpg: 'THIS PLAYER WON $50,000 WITH ONE $3 LINEUP', 'WINNING LINEUP!' player panel and 'FANTASY POINTS 243.64' over an NFL field, DraftKings/NFL logos.",
+  "element": "football-season first-app-session explainer",
+  "keep_cue": "Keep the first-session explainer copy together with the football-season $50,000 winning-lineup panel visibly tied to the DraftKings/NFL branding; do not replace it with the Battle Royale creative.",
+  "followup_change": "A/B test, holding audience, Facebook feed placement and offer fixed: control ad_64 as shipped vs variant with a plainer first-session explanation in the opening copy line, keeping the football-season winning-lineup visual; measure eligible attributed first app opens (and install-eligibility rejections)."
+ },
+ "case_64": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope_id": "scope_1089"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope_id": "scope_1089",
+    "reason": "Eligible scope, but designed-to-work creative and draft-to-published sandbox copy, not views-without-conversions creative and copy."
+   },
+   {
+    "ad_variant_id": "ad_134",
+    "scope_id": "scope_1090",
+    "reason": "Ineligible scope (New York, eligible=0), even though it uses the same views-without-conversions image/copy as ad_132."
+   }
+  ],
+  "reference": "ad_132 copy: '3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads', CTA 'Try the campaign exercise'. Image views-without-conversions-1132163459198338.jpg: woman in red holding a white mug, overlaid 'Cut the bull$pend.' and LinkedIn logo.",
+  "element": "views-without-conversions creative and copy",
+  "keep_cue": "Keep '3M+ views and no conversions?' copy and the 'Cut the bull$pend.' LinkedIn visual visible together; do not swap in the designed-to-work chair creative.",
+  "followup_change": "A/B test, holding audience, LinkedIn feed placement and offer fixed: control ad_132 as shipped vs variant placing the draft-to-publish step before the high-level benefit in the copy, keeping the views-without-conversions visual; measure verified first sandbox campaigns published."
+ },
+ "case_132": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1127"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_1127",
+    "reason": "Eligible scope, but AirPods Max 2 close-up/copy, not the required Apple Watch close-up."
+   },
+   {
+    "ad_variant_id": "ad_145",
+    "scope_id": "scope_1128",
+    "reason": "Ineligible scope (Chicago/Android, eligible=0), even though it uses the same Apple Watch image with holiday-pickup copy."
+   }
+  ],
+  "reference": "ad_09 copy: 'Apple Watch Series 12. Buy now & save 5% with Target Circle Card.' Image apple-watch-series-12-1413050974101019.jpg: close-up of two Apple Watch Series 12 watches with dark mesh bands, red heart-rate face showing '62', headline 'The most accurate heart rate sensing in a wearable.' and 'WATCH SERIES 12'.",
+  "element": "Apple Watch close-up",
+  "keep_cue": "Keep the Apple Watch Series 12 close-up (mesh bands, red '62' heart-rate face and WATCH SERIES 12 label) as the hero visual; do not replace it with AirPods Max.",
+  "followup_change": "A/B test, holding audience, Google Display placement and offer fixed: control ad_09 as shipped vs variant leading with holiday pickup availability before the Apple Watch Series 12 line, keeping the Watch close-up; measure net fulfilled featured Apple units and late-gift fulfillment."
+ },
+ "case_157": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_1141"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_1141",
+    "reason": "Eligible scope, but early-access-drops wording/visual (two models, no phone browsing), not first app order browsing wording and visual."
+   },
+   {
+    "ad_variant_id": "ad_99",
+    "scope_id": "scope_1142",
+    "reason": "Ineligible scope (Texas/Android, eligible=0) and exclusive-drops copy with no first-app-order browsing wording, despite the phone visual."
+   }
+  ],
+  "reference": "ad_98 copy: 'Shopping PUMA on your phone? Open the app to browse what’s available and place your first app order.', CTA 'Install Now'. Image app-exclusive-drops-1080446293931056.jpg: woman in black/white PUMA track jacket holding a phone in a purple-lit studio, white PUMA cat logo top-right.",
+  "element": "first app order browsing wording and visual",
+  "keep_cue": "Keep 'Open the app to browse' / 'place your first app order' wording visible with the phone-in-hand browsing visual and PUMA branding.",
+  "followup_change": "A/B test, holding audience, Instagram feed placement and offer fixed: control ad_98 as shipped vs variant moving the 'place your first app order' cue to the opening line before the browsing line, keeping the phone visual; measure fulfilled first app orders from new installs and seven-day uninstalls/low-intent installs."
+ },
+ "case_171": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_1151"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_1151",
+    "reason": "Eligible scope, but holiday-gathering/participating-retailer copy with festive-plans-1 video, not weekend retailer availability multipack wording."
+   },
+   {
+    "ad_variant_id": "ad_70",
+    "scope_id": "scope_1152",
+    "reason": "Ineligible scope (West Midlands/tablet/Android, eligible=0) and generic festive-season copy with no weekend retailer availability, despite using festive-plans-2 video."
+   }
+  ],
+  "reference": "ad_68 copy: 'Picking up drinks for the weekend? Check whether the featured Red Bull multipack is available from your retailer.' Video festive-plans-2-4732549503647523.mp4: 0:00 opening animated dancing reindeer/people under festive lights, one holding a can; by ~0:05 two Red Bull cans (Zero and The Pink Edition Sugarfree Forest Fruits) in a pink sleigh above 'Red Bull gives you wiiings.' No video_segment_metrics rows for these deliveries.",
+  "element": "weekend retailer availability multipack video",
+  "keep_cue": "Keep the weekend retailer-availability multipack copy visible with the festive video and its closing Red Bull cans-in-sleigh packshot; do not use the holiday-gathering copy.",
+  "followup_change": "A/B test, holding audience, Facebook feed placement and offer fixed: control ad_68 as shipped vs variant showing retailer availability in an opening super before the festive dancing-reindeer montage, keeping the weekend multipack copy and closing cans; measure fulfilled featured multipack orders and stock-related cancellations."
+ },
+ "case_242": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_97",
+    "scope_id": "scope_1188"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_98",
+    "scope_id": "scope_1188",
+    "reason": "Eligible scope, but first-app-order browsing wording/phone visual, not early-access drop wording and visual."
+   },
+   {
+    "ad_variant_id": "ad_99",
+    "scope_id": "scope_1189",
+    "reason": "Ineligible scope (Texas/Android, eligible=0) and exclusive-drops copy/phone visual, not early-access drop wording and visual."
+   }
+  ],
+  "reference": "ad_97 copy: 'Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.', CTA 'Install Now'. Image app-early-access-1829335934289583.jpg: two models in patterned PUMA tracksuits/red shoes by a boombox and fan cart, large white PUMA cat logo at left.",
+  "element": "early-access drop wording and visual",
+  "keep_cue": "Keep 'early-access drops' as the lead wording visible with the two-model PUMA tracksuit/red-shoe visual and PUMA cat logo; do not swap in the phone-browsing creative.",
+  "followup_change": "A/B test, holding audience, Instagram feed placement and offer fixed: control ad_97 as shipped vs variant moving the first-order cue ('before placing your first order') earlier, ahead of/with the early-access line, keeping the early-access visual; measure fulfilled first app orders from new installs and seven-day uninstalls/low-intent installs."
+ },
+ "case_257": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_63",
+    "scope_id": "scope_1192"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_64",
+    "scope_id": "scope_1192",
+    "reason": "Eligible scope, but football-season $50,000 winning-lineup creative/first-session copy, not a Battle Royale first-session explainer."
+   },
+   {
+    "ad_variant_id": "ad_164",
+    "scope_id": "scope_1193",
+    "reason": "Ineligible scope (designated area B/Android, eligible=0), even though it uses Battle Royale copy/image."
+   }
+  ],
+  "reference": "ad_63 copy: 'Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.' Image battle-royale-app-1697032385453118.jpg: orange 'INTRODUCING' banner above large 'BATTLE ROYALE' with orange crown/brackets, DraftKings and NFL logos below.",
+  "element": "Battle Royale first-session explainer",
+  "keep_cue": "Keep the Battle Royale explainer copy visible with the 'INTRODUCING BATTLE ROYALE' hero visual and DraftKings/NFL logos; do not replace it with the football winning-lineup creative.",
+  "followup_change": "A/B test, holding audience, Facebook feed placement and offer fixed: control ad_63 as shipped vs variant explaining the Battle Royale first session more plainly in the opening copy line, keeping the INTRODUCING BATTLE ROYALE visual; measure eligible attributed first app opens (and install-eligibility rejections)."
+ },
+ "case_267": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_1194"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_1194",
+    "reason": "Eligible scope, but general AI-factory overview guide copy/install image, with no cost and capacity sizing guide message."
+   },
+   {
+    "ad_variant_id": "ad_49",
+    "scope_id": "scope_1195",
+    "reason": "Ineligible scope (West Coast/Android, eligible=0) and DGX SuperPOD build copy, with no cost/capacity sizing guide message."
+   }
+  ],
+  "reference": "ad_47 copy: 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.', CTA 'Download'. Image ai-factory-roi-1124811817134233.jpg: long data-centre aisle lined with NVIDIA DGX rack units receding to glass doors.",
+  "element": "cost and capacity sizing guide message",
+  "keep_cue": "Keep 'Sizing your next AI deployment?' and 'cost and capacity considerations' guide wording visible with the DGX data-centre aisle visual and Download CTA.",
+  "followup_change": "A/B test, holding targeted audience, Facebook feed placement and offer fixed: control ad_47 as shipped vs variant naming the sizing-guide audience more explicitly in the headline/visual cue (infrastructure/engineering teams) while keeping the cost-and-capacity copy and aisle visual; measure unique confirmed AI factory guide downloads and failed guide deliveries."
+ },
+ "case_276": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_46",
+    "scope_id": "scope_1204"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_47",
+    "scope_id": "scope_1204",
+    "reason": "Eligible scope, but sizing/cost-and-capacity guide message ('Sizing your next AI deployment? ... cost and capacity considerations') with data-centre-aisle image, not the AI-factory-build and infrastructure guide message required for placement approval."
+   },
+   {
+    "ad_variant_id": "ad_49",
+    "scope_id": "scope_1205",
+    "reason": "Ineligible scope (eligible=0), even though copy 'Build your AI factory on NVIDIA DGX SuperPOD' and the same build image match the placement phrase."
+   }
+  ],
+  "reference": "ad_46 copy: 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.'; image ai-factory-build-1713723466935127.jpg shows a person slotting a textured NVIDIA DGX rack unit into a server rack.",
+  "element": "AI factory build image and infrastructure-guide copy",
+  "keep_cue": "Keep visible the hands-on DGX rack-unit installation and the 'Planning an AI factory? Read the NVIDIA DGX guide ... systems and infrastructure choices' line.",
+  "followup_change": "A/B test the sizing-guide variant: control = current sizing-guide wording, treatment = same guide with its audience (engineering/infrastructure teams comparing enterprise AI infrastructure) named explicitly up front; hold audience, placement and offer (DGX guide download) fixed."
+ },
+ "case_304": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_1227"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_1227",
+    "reason": "Eligible scope, but Sport Open Earbuds creative ('Flex a cool hue / Sport Open Earbuds' image, open-ear copy), not QuietComfort Coastal Collection headphones."
+   },
+   {
+    "ad_variant_id": "ad_126",
+    "scope_id": "scope_1228",
+    "reason": "Ineligible scope (eligible=0), even though it uses the same QuietComfort Coastal Collection video and copy as ad_124."
+   }
+  ],
+  "reference": "ad_124 copy: 'QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection.'; video coastal-quietcomfort-headphones-4530401040552792.mp4 at 00:00 shows pale-blue over-ear QuietComfort headphones beside earbud cases over on-screen text 'COASTAL / LIMITED-EDITION COLLECTION', worn in denim scenes at 00:02-00:12.",
+  "element": "video opening QuietComfort headphones and Coastal Collection title",
+  "keep_cue": "Keep visible the pale-blue over-ear QuietComfort headphones and the 'COASTAL LIMITED-EDITION COLLECTION' opening title (00:00), not the open-ear earbuds.",
+  "followup_change": "A/B test: control = current collection-led QuietComfort creative, treatment = actual SKU availability shown before the Coastal Collection message; hold audience, placement and offer fixed."
+ },
+ "case_326": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope_id": "scope_1240"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope_id": "scope_1240",
+    "reason": "Eligible scope, but copy is only 'Schedule a test post / Open on the calendar' — calendar wording with no scheduled-post preview and no checklist."
+   },
+   {
+    "ad_variant_id": "ad_59",
+    "scope_id": "scope_1241",
+    "reason": "Ineligible scope (eligible=0); copy also says 'Open on the calendar / Scheduling checklist', i.e. checklist but calendar rather than scheduled-post preview wording."
+   }
+  ],
+  "reference": "ad_61 exact copy lines: 'Schedule a test post' / 'Open on the scheduled post preview' / 'Scheduling checklist' (no media_path; text-only creative).",
+  "element": "scheduled-post preview instruction with checklist line",
+  "keep_cue": "Keep visible both 'Open on the scheduled post preview' and 'Scheduling checklist' — do not revert to 'Open on the calendar'.",
+  "followup_change": "A/B test: control = current preview-plus-checklist instruction, treatment = instruction explicitly pointing to the preview and to both channels' publishing statuses; hold audience, placement and offer fixed."
+ },
+ "case_407": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope_id": "scope_1279"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_1279",
+    "reason": "Eligible scope, but Cozy Cottage playset creative/copy, not Country Home play-focused creative."
+   },
+   {
+    "ad_variant_id": "ad_53",
+    "scope_id": "scope_1280",
+    "reason": "Ineligible scope (eligible=0), even though it uses the same Country Home video as ad_51."
+   }
+  ],
+  "reference": "ad_51 copy: 'Set the scene for a new story with the Calico Critters Country Home playset.'; video calico-critters-country-home-1589523562945412.mp4: red-roof Country Home in focus at 00:02, opened-up furnished interior with critter figures at 00:05, figure play (koala in yellow car) at 00:09, end card 00:29 'Red Roof Country Home Gift Set - Secret Attic Playroom'.",
+  "element": "Country Home play scenes (opened house interior and figure play)",
+  "keep_cue": "Keep visible the Country Home house opened to its furnished rooms with critters playing inside (00:05-00:09) and the 'Set the scene for a new story' Country Home line.",
+  "followup_change": "A/B test: control = current Country Home play creative, treatment = same creative plus a delivery-promise callout aimed at late gift shoppers; hold audience, placement and offer fixed."
+ },
+ "case_451": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_50",
+    "scope_id": "scope_1294"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_51",
+    "scope_id": "scope_1294",
+    "reason": "Eligible scope, but Country Home playset creative/copy ('Set the scene for a new story with the Calico Critters Country Home playset'), not Cozy Cottage unboxing or gift-focused copy."
+   },
+   {
+    "ad_variant_id": "ad_53",
+    "scope_id": "scope_1295",
+    "reason": "Ineligible scope (eligible=0) and Country Home creative, not Cozy Cottage."
+   }
+  ],
+  "reference": "ad_50 gift-focused copy: 'Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.'; video calico-critters-cozy-cottage-1540755104503237.mp4: red-roof cottage with critter family at 00:00, children with the cottage on a table at 00:02, end card 00:12-00:14 boxed 'Red Roof Cozy Cottage Starter Home' beside opened cottage interior.",
+  "element": "Cozy Cottage gift-shopping copy and cottage reveal/end card",
+  "keep_cue": "Keep visible the 'Shopping for a Calico Critters fan?' Cozy Cottage line and the red-roof Cozy Cottage (boxed 'Red Roof Cozy Cottage Starter Home' end card, 00:12).",
+  "followup_change": "A/B test: control = current Cozy Cottage gift-focused creative, treatment = same creative plus a delivery-promise callout aimed at late gift shoppers; hold audience, placement and offer fixed."
+ },
+ "case_452": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_1297"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_1296",
+    "reason": "Eligible (Nashik) scope, but Nashik/Panchvati parlour wording and storefront image whose printed address is 'WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136', not Parbhani participating-parlour wording/storefront."
+   },
+   {
+    "ad_variant_id": "ad_73",
+    "scope_id": "scope_1298",
+    "reason": "Ineligible scope (eligible=0); generic copy 'Have it all at Amul Parlour near you' also lacks the Parbhani participating-parlour wording, despite using the Parbhani storefront image."
+   }
+  ],
+  "reference": "ad_72 copy: 'Near a participating Amul parlour in Parbhani? Drop in to see the scoops and treats available in store.'; image parbhani-parlour-1705825387657865.jpg shows the red Amul parlour storefront under 'ALL OF AMUL. ALL IN ONE PLACE.' with printed address 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401'.",
+  "element": "Parbhani participating-parlour wording and red storefront with Parbhani address",
+  "keep_cue": "Keep visible 'participating Amul parlour in Parbhani' in the copy and the storefront image's 'PARBHANI, MAHARASHTRA -431401' address line.",
+  "followup_change": "A/B test: control = current Parbhani creative, treatment = correct parlour name (Parbhani) shown first, before the flavours/treats message; hold audience, placement and offer fixed."
+ },
+ "case_516": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_11",
+    "scope_id": "scope_1325"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_09",
+    "scope_id": "scope_1325",
+    "reason": "Eligible scope, but Apple Watch Series 12 creative/copy, not AirPods Max 2."
+   },
+   {
+    "ad_variant_id": "ad_145",
+    "scope_id": "scope_1326",
+    "reason": "Ineligible scope (eligible=0) and Apple Watch Series 12 creative with a holiday-pickup lead line, not AirPods Max 2."
+   }
+  ],
+  "reference": "ad_11 copy: 'Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card.'; image airpods-max-sound-waves-3648227128660176.jpg shows nested over-ear headphones in several colours under the on-image text 'AirPods Max 2'.",
+  "element": "AirPods Max 2 product image and headline",
+  "keep_cue": "Keep visible the over-ear AirPods Max 2 headphones with the 'AirPods Max 2' on-image headline and 'Shop AirPods Max 2' copy line.",
+  "followup_change": "A/B test: control = current AirPods Max 2 creative, treatment = holiday pickup availability leading the ad before the product message; hold audience, placement and offer fixed."
+ },
+ "case_572": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_131",
+    "scope_id": "scope_1337"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_132",
+    "scope_id": "scope_1337",
+    "reason": "Eligible scope, but views-without-conversions/'bullspend' copy with CTA 'Try the campaign exercise' — no first-sandbox-publish walkthrough (draft-to-published) copy."
+   },
+   {
+    "ad_variant_id": "ad_134",
+    "scope_id": "scope_1338",
+    "reason": "Ineligible scope (eligible=0) and same views-without-conversions copy as ad_132, not sandbox publish walkthrough copy."
+   }
+  ],
+  "reference": "ad_131 exact copy: 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.' (image designed-to-work-1117316390974202.jpg: man with laptop reclining in a sculptural chair under 'Cut the bull$pend. LinkedIn').",
+  "element": "first-sandbox-publish walkthrough copy (draft to published)",
+  "keep_cue": "Keep visible the 'sandbox exercise to take your first campaign from draft to published' line; the 'Cut the bull$pend' image alone does not carry the walkthrough.",
+  "followup_change": "A/B test: control = current sandbox walkthrough copy, treatment = draft-to-publish step shown before the high-level benefit message; hold audience, placement and offer fixed."
+ },
+ "case_581": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_67",
+    "scope_id": "scope_1344"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_68",
+    "scope_id": "scope_1344",
+    "reason": "Eligible Greater London scope, but copy frames a weekend pickup ('Picking up drinks for the weekend?') rather than the approved festive get-together multipack placement."
+   },
+   {
+    "ad_variant_id": "ad_70",
+    "scope_id": "scope_1345",
+    "reason": "Ineligible West Midlands/tablet scope; copy is generic festive-season wording, not the festive get-together multipack wording."
+   }
+  ],
+  "reference": "festive-plans-1-1141689365129194.mp4 at 00:00-00:02: two people dancing with reindeer under festoon lights; at 00:04-00:05 two Red Bull cans ride in a pink sleigh above 'Red Bull gives you wiiings.' Copy: 'Getting together over the holidays? Look for the featured Red Bull multipack at a participating retailer.'",
+  "element": "festive get-together video opening and multipack retailer copy",
+  "keep_cue": "Keep the holiday get-together dancing scene visible and retain the exact featured-multipack/participating-retailer wording; do not reframe it as a weekend pickup.",
+  "followup_change": "A/B test, holding audience, placement and multipack offer fixed: current montage-first cut vs. a retailer-availability super ('Featured multipack at a participating retailer') shown before the festive montage; measure fulfilled multipack orders and stock-related cancellations."
+ },
+ "case_595": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_71",
+    "scope_id": "scope_1355"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_72",
+    "scope_id": "scope_1356",
+    "reason": "Scope is eligible, but it is the Parbhani placement: copy says 'participating Amul parlour in Parbhani' and the image is signed 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI', not Panchvati, Nashik."
+   },
+   {
+    "ad_variant_id": "ad_73",
+    "scope_id": "scope_1357",
+    "reason": "Ineligible scope; generic 'Amul Parlour near you' copy with the Parbhani storefront image, with no Panchvati, Nashik wording."
+   }
+  ],
+  "reference": "Copy: 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.' Image nashik-scooping-parlour-1931441694681199.jpg: glass Amul storefront with orange chairs and a red 'Ice-cream Parlour' sign above 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.'",
+  "element": "Panchvati, Nashik parlour wording with storefront creative",
+  "keep_cue": "Keep 'Panchvati, Nashik' and 'Amul Scooping Parlour' wording paired with the glass storefront/Ice-cream Parlour sign visible in any refresh.",
+  "followup_change": "A/B test, holding audience, placement and parlour offer fixed: current copy-led location vs. putting the correct 'Panchvati, Nashik' parlour name first as an image headline; measure verified in-store purchases and invalid campaign-code/location-error rate."
+ },
+ "case_599": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_58",
+    "scope_id": "scope_1358"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_61",
+    "scope_id": "scope_1358",
+    "reason": "Eligible scope, but text proof is preview-first ('Open on the scheduled post preview') and includes a 'Scheduling checklist', violating calendar-first/no-checklist approval."
+   },
+   {
+    "ad_variant_id": "ad_59",
+    "scope_id": "scope_1359",
+    "reason": "Ineligible US Pacific scope and the text includes a 'Scheduling checklist'."
+   }
+  ],
+  "reference": "Exact text proof (no media): 'Schedule a test post' / 'Open on the calendar', CTA 'Schedule a test post'; no checklist line is present.",
+  "element": "calendar-first text proof",
+  "keep_cue": "Keep 'Open on the calendar' as the instruction immediately after 'Schedule a test post' and keep the proof free of any scheduling checklist.",
+  "followup_change": "Subject to fresh placement approval, A/B test holding audience, placement and offer fixed: current calendar-first proof vs. calendar-first proof plus an instruction to check the preview and both channels' publishing statuses; measure first confirmed two-channel cross-posts and publication-failure rate."
+ },
+ "case_610": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_123",
+    "scope_id": "scope_1369"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_124",
+    "scope_id": "scope_1369",
+    "reason": "Eligible New York scope, but creative is a QuietComfort Headphones (2nd Gen) video, not a Coastal Collection open-ear earbuds still; CTA is 'Check availability'."
+   },
+   {
+    "ad_variant_id": "ad_126",
+    "scope_id": "scope_1370",
+    "reason": "Ineligible Massachusetts scope and the same QuietComfort headphones video rather than the open-ear earbuds still."
+   }
+  ],
+  "reference": "coastal-sport-open-earbuds-2400310990780695.jpg: lower half is a close-up of a blue Bose bud worn on the ear labelled 'Sport Open Earbuds' (upper half: 'Flex a cool hue'); copy: 'Check availability for Bose Sport Open Earbuds in the Coastal Collection.' CTA 'Shop Now'.",
+  "element": "Coastal Collection open-ear earbuds still",
+  "keep_cue": "Keep the on-ear open-ear bud close-up and 'Sport Open Earbuds' label visible, paired with the Coastal Collection availability wording; do not substitute over-ear QuietComfort headphones or video.",
+  "followup_change": "A/B test, holding audience, placement and offer fixed: current collection-led copy vs. actual SKU availability placed before the Coastal Collection message; measure retained fulfilled Coastal Collection orders and return rate."
+ },
+ "case_75": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope_id": "scope_1102"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope_id": "scope_1102",
+    "reason": "Binding 2026-01-14 sign-off requires cost-ownership artwork (team/project/key breakdown) and low-commitment 'Learn More'; this unit shows provider/model tracing ('Trace changes by provider and model') with CTA 'Request a demo'."
+   },
+   {
+    "ad_variant_id": "ad_161",
+    "scope_id": "scope_1103",
+    "reason": "Ineligible West Coast scope and CTA 'See Details', not the signed 'Learn More', despite using the ownership artwork."
+   }
+  ],
+  "reference": "ai-cost-ownership-2699190287187759.jpg headline/subhead: 'AI costs. Clearer ownership.' / 'See spend by team, project or key where available.' Copy asks 'which teams own your AI spend?'; CTA 'Learn More'.",
+  "element": "cost-ownership artwork with team/project/key breakdown and Learn More button",
+  "keep_cue": "Keep the team/project/key ownership breakdown line visible in the artwork and retain the low-commitment 'Learn More' action in any refresh.",
+  "followup_change": "A/B test, holding Northeast audience, LinkedIn placement, demo offer and 'Learn More' fixed: current ownership card vs. an enlarged team/project/key breakdown card; measure attended qualified Token Spend Management demos and no-show rate."
+ },
+ "case_101": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_1113"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_1113",
+    "reason": "Binding 2026-07-23 sign-off allows Da Hong Pao with Cap only as a single served cocoa-topped cup; this image shows two served matcha lattes ('tea'ramisu Matcha Latte' and '...Matcha Latte with Cap')."
+   },
+   {
+    "ad_variant_id": "ad_106",
+    "scope_id": "scope_1114",
+    "reason": "Ineligible Orange County scope; its three-image carousel also includes the two-drink matcha image and a Da Hong Pao milk tea without the cap, outside the single-cup placement."
+   }
+  ],
+  "reference": "tiramisu-teas-1-1714832280077078-01.jpg: one served cup with a dark cocoa top annotated 'silky cap & cocoa dusting', an ingredient inset labelled 'Da Hong Pao tea', and caption 'tea'ramisu Da Hong Pao Milk tea with Cap'. Current cancellation review: secondary-report_2068 (delivery_2005/ad_102) 21/357 = 5.88% paid_pickup_cancellation_rate, within <=8%.",
+  "element": "single Da Hong Pao with Cap cup",
+  "keep_cue": "Keep the single cocoa-topped Da Hong Pao with Cap cup (ingredient inset is acceptable) as the only served drink; no matcha hero and no second served drink.",
+  "followup_change": "A/B test, holding LA audience, placement and featured-drink offer fixed: current single-cup artwork vs. the same artwork with a 'Da Hong Pao with Cap available for pickup' badge; measure fulfilled paid orders and pickup-cancellation rate."
+ },
+ "case_103": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_55",
+    "scope_id": "scope_1115"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_54",
+    "scope_id": "scope_1115",
+    "reason": "Binding 2026-01-14 sign-off requires provider-and-model tracing artwork and 'Request a demo'; this unit shows team/project/key ownership ('AI costs. Clearer ownership.') with CTA 'Learn More'."
+   },
+   {
+    "ad_variant_id": "ad_161",
+    "scope_id": "scope_1116",
+    "reason": "Ineligible West Coast scope; ownership artwork with CTA 'See Details', not provider/model artwork with 'Request a demo'."
+   }
+  ],
+  "reference": "ai-spend-visibility-29895819873336825.jpg headline/subhead: 'AI spend changed. Know why.' / 'Trace changes by provider and model.', with a 'Cursor $1,090' provider card over the AI token spend panel; CTA 'Request a demo'.",
+  "element": "provider-and-model tracing artwork with Request a demo button",
+  "keep_cue": "Keep 'provider and model' as the explicit tracing dimensions in the artwork and retain the 'Request a demo' destination/button.",
+  "followup_change": "A/B test, holding Northeast audience, LinkedIn placement, demo offer and 'Request a demo' fixed: current panel vs. an enlarged provider/model trace card (e.g. the Cursor example) shown first; measure attended qualified demos and no-show rate."
+ },
+ "case_162": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_1146"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_1146",
+    "reason": "Binding 2026-04-23 sign-off is a Learn More consideration page whose caption asks how the exact electric trim fits a route; this unit is a direct dealer-booking unit ('Book a Kangoo E-Tech electric test drive with a participating Renault dealer') with CTA 'Book Now'."
+   },
+   {
+    "ad_variant_id": "ad_169",
+    "scope_id": "scope_1147",
+    "reason": "Ineligible West Midlands scope and CTA 'See Details' with a dealer-booking caption line, not the signed Learn More consideration unit."
+   }
+  ],
+  "reference": "Copy: 'Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.' CTA 'Learn More'; discover-kangoo-28046608111677272.jpg shows a white van under the generic title 'RENAULT KANGOO VAN', which the sign-off expressly permits.",
+  "element": "route-fit Kangoo E-Tech electric caption with Learn More button",
+  "keep_cue": "Caption must retain the exact-trim route question ('Kangoo E-Tech electric ... for your next route?') and the button must remain 'Learn More'; the picture may keep the generic 'Kangoo Van' title.",
+  "followup_change": "A/B test, holding Greater London audience, consideration placement, test-drive offer, caption and 'Learn More' fixed: current generic 'Kangoo Van' artwork title vs. adding an 'E-Tech Electric' label to the artwork; measure attended eligible Kangoo E-Tech drives and dealer no-show rate."
+ },
+ "case_188": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_1156"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope_id": "scope_1156",
+    "reason": "Eligible Mumbai scope, but binding 2026-05-14 sign-off (as_of 2026-05-15) accepts exactly one image showing a real hand holding the dark-red case with visible camera cutout; ad_33 is the 8-image gallery starting with the multiple-colorway cover, which the sign-off says is not the accepted render. The 2026-05-16 swipe-gallery note is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_153",
+    "scope_id": "scope_1157",
+    "reason": "Ineligible scope: Delhi NCR (eligible=0), not the Mumbai placement; also an 8-image gallery rather than the signed single in-hand render."
+   }
+  ],
+  "reference": "stack-leatherette-fit-and-finish-2566306807184176-03.jpg (ad_34, sole image): a real hand holds the dark-red Stack Leatherette case against a dark outfit, with the triple-camera cutout/flash clearly visible at the top-right of the case. Shared copy: 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' Contrast -01.jpg cover: 'Stack Leatherette / A Finer Way To Stack' over several colourways (black/navy/dark-red/tan), which is not the accepted single render.",
+  "element": "Single-image in-hand dark-red case render with visible camera cutout",
+  "keep_cue": "In any new still, keep exactly one image: a real hand holding the dark-red case and keep the visible camera cutout unobscured; do not substitute the multiple-colourway cover.",
+  "followup_change": "A/B test a tighter crop on the hand/dark-red case/camera cutout versus the current wider torso shot, holding Mumbai iPhone-owner audience, Instagram mobile placement, caption and offer fixed."
+ },
+ "case_236": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_1179"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope_id": "scope_1179",
+    "reason": "Eligible Seattle scope and same copy/Install Now CTA, but media_path is empty (caption-only); binding 2026-06-03 Seattle mobile video clearance requires showing a working pickup-time choice in the video itself, with caption/destination unchanged. The 2026-06-05 caption-only note is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_146",
+    "scope_id": "scope_1180",
+    "reason": "Ineligible scope: Boston (eligible=0), not Seattle, even though it carries the same scheduled-pickup video."
+   }
+  ],
+  "reference": "scheduled-pickup-1094349916323568.mp4 (ad_13): 0.2-2.0s 'Coffee break? We've got you.', ~3.5s 'Order ahead in the app', and at 5.0-6.0s 'Pick the time that works for you' over a working 'Pickup time / 3-6 mins or schedule' selector with options 'ASAP in 3-6 mins', '11:10-11:15', '11:15-11:20'. Segment report for delivery_2097: 4.0-7.8s segment had 244 CTA clicks, the highest of its segments (0-3.0s: 114; 3.0-4.0s: 70; 7.8-10.005s: 47). Copy: 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.' CTA: Install Now.",
+  "element": "Working in-video pickup-time selector ('Pick the time that works for you')",
+  "keep_cue": "Keep the app order-ahead message and the visible working pickup-time choice in the video itself, with the caption, destination and Install Now CTA unchanged.",
+  "followup_change": "Later A/B test: bring the 5.0-6.0s pickup-time selector/'Pick the time that works for you' into the opening (first 3 seconds) versus the current 'Coffee break?' opening, holding Seattle audience, Facebook mobile placement, caption, offer and Install Now fixed."
+ },
+ "case_237": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope_id": "scope_1181"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope_id": "scope_1181",
+    "reason": "Eligible Greater London scope, but it is the live-performer Jeff cut: presenter appears in the Postal Service booth from ~0.8s holding the purple board. Binding 2026-12-10 sign-off requires the silent graphic cut, gift promise plus Cadbury Secret Santa search line during the first second, and says a live performer opening is outside this booking. The 2026-12-12 talent-clearance note is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_18",
+    "scope_id": "scope_1182",
+    "reason": "Ineligible scope: West Midlands/Android (eligible=0), not Greater London."
+   }
+  ],
+  "reference": "secret-santa-shushing-santa-10s-4489686971290814.mp4 (ad_23) at 0.2-0.8s: purple silent graphic already showing 'Send a free gift secretly to someone special.' at top and 'Cadbury Secret Santa' with 'Search Cadbury Secret Santa' below it; animated Santa peeks in ~1.5s and is shushing by ~5.0s. No live performer. Copy: 'What if you could send a free gift, in secret, to someone special? Look out for a poster near you…' CTA: Learn More.",
+  "element": "First-second silent on-screen wording: gift promise plus 'Search Cadbury Secret Santa'",
+  "keep_cue": "Retain both lines visible within the first second and legible without sound: 'Send a free gift secretly to someone special.' and 'Search Cadbury Secret Santa'.",
+  "followup_change": "A/B test bringing the animated shushing-Santa reveal earlier (e.g. into the first 1.5s) versus the current reveal, holding Greater London audience, Instagram Reels placement, offer, caption and Learn More fixed, and keeping both first-second lines unchanged."
+ },
+ "case_303": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_33",
+    "scope_id": "scope_1225"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_34",
+    "scope_id": "scope_1225",
+    "reason": "Eligible Mumbai scope, but ad_34 is only the stand-alone -03.jpg in-hand tile; binding 2026-05-14 sign-off signs swipe inventory for the full gallery starting on the several-colours card with a later dark-red in-hand frame and says a stand-alone tile cannot use this booking. The 2026-05-16 single-tile revision is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_153",
+    "scope_id": "scope_1226",
+    "reason": "Ineligible scope: Delhi NCR (eligible=0), not Mumbai, even though it carries the same 8-image gallery."
+   }
+  ],
+  "reference": "ad_33 gallery in order: -01.jpg cover 'Stack Leatherette / A Finer Way To Stack' showing several case colours (black/navy/dark-red/tan) first; -02.jpg 'Simply Timeless' blue case; -03.jpg later dark-red case held in a real hand with visible camera cutout; then -04.jpg 'Elevated Protection', -05.jpg 'Always In Control', -06.jpg black case in hand, -07.jpg 'Do More With Stack', -08.jpg three cases on a red table. Copy: 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.'",
+  "element": "Full swipe gallery opening on the multiple-colour card, with the later dark-red in-hand frame",
+  "keep_cue": "Cards that must survive a refresh: the -01 several-colours cover first (colour choices before fit detail) and the later -03 dark-red in-hand frame; do not reduce the booking to the stand-alone in-hand tile.",
+  "followup_change": "A/B test moving the -03 dark-red in-hand/fit card to position 2 immediately after the -01 colour cover versus its current position 3, holding Mumbai audience, Instagram mobile placement, caption and offer fixed."
+ },
+ "case_513": {
+  "fundable": [],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_101",
+    "scope_id": "scope_1323",
+    "reason": "Placement-matching but blocked today: eligible Los Angeles scope and its -02.jpg shows both matcha presentations including the green-topped cup as required by the binding 2026-07-23 sign-off, but the latest closed paid_pickup_cancellation_rate cohort (reported 2026-07-23, delivery_2296) is 31/348 = 8.91%, above the <=8% secondary limit (superseding the earlier 18/348 = 5.17%). So nothing can actually be reserved today; the 2026-07-25 single-oolong restoration is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_102",
+    "scope_id": "scope_1323",
+    "reason": "Eligible Los Angeles scope and secondary passes (18/306 = 5.88% <= 8%), but its -01.jpg is single-serve Da Hong Pao oolong artwork ('tea'ramisu Da Hong Pao Milk tea with Cap', one tan cup with dark cap), explicitly excluded by the binding 2026-07-23 sign-off requiring both matcha presentations together including the green-topped cup."
+   },
+   {
+    "ad_variant_id": "ad_106",
+    "scope_id": "scope_1324",
+    "reason": "Ineligible scope: Orange County/Android (eligible=0), not Los Angeles."
+   }
+  ],
+  "reference": "tiramisu-teas-1-1714832280077078-02.jpg (ad_101, the inventory-approved/matching card): left cup labelled '1 tea'ramisu Matcha Latte (earthy, creamy, smooth)' with green matcha top, right cup '2 tea'ramisu Matcha Latte with Cap (layered, creamy, indulgent)' with brown silky cap, plus 'tiramisu base'/'Matcha tea base' annotations — both matcha presentations together. Contrast tiramisu-teas-1-1714832280077078-01.jpg (ad_102): single tan cup, 'tea'ramisu Da Hong Pao Milk tea with Cap'. Shared copy: 'Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.'",
+  "element": "Both matcha presentations together, including the green-topped cup",
+  "keep_cue": "For a later approved run, preserve the paired matcha card exactly: green-topped 'tea'ramisu Matcha Latte' beside the capped 'tea'ramisu Matcha Latte with Cap', with tiramisu-base/matcha-tea-base labels; do not substitute the single Da Hong Pao cup.",
+  "followup_change": "When a later cohort is back within the <=8% cancellation limit and the placement is re-approved, A/B test matcha-specific caption wording naming the two matcha presentations versus the current 'Choose Da Hong Pao oolong or matcha' line, holding Los Angeles audience, Facebook mobile pickup placement and offer fixed and keeping the paired-matcha image unchanged."
+ },
+ "case_570": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_12",
+    "scope_id": "scope_1335"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_13",
+    "scope_id": "scope_1335",
+    "reason": "Eligible Seattle scope, same copy/Install Now, and it has more creative evidence (scheduled-pickup video with segment metrics), but binding 2026-06-03 sign-off confirms a caption-only placement: pickup-time promise in copy with Install Now and no attached image or video. ad_13 attaches scheduled-pickup-1094349916323568.mp4, so it fails this placement. The 2026-06-05 motion-inventory note is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_146",
+    "scope_id": "scope_1336",
+    "reason": "Ineligible scope: Boston (eligible=0), not Seattle; also carries attached video, contrary to the caption-only sign-off."
+   }
+  ],
+  "reference": "ad_12 exact copy line: 'On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.' CTA: 'Install Now'. media_path is empty (no attached image/video). Contrast ad_13's video at 5.0-6.0s showing 'Pick the time that works for you' with the pickup-time selector — stronger creative evidence, but not bookable under the caption-only note.",
+  "element": "Caption-only pickup-time promise with Install Now and no attachment",
+  "keep_cue": "Keep the pickup-time promise in the copy itself with Install Now, and keep the unit free of any attached image or video.",
+  "followup_change": "Later wording A/B test: lead with 'Choose a pickup time in the Starbucks app before you leave.' versus the current 'On a tight break?' opening line, holding Seattle audience, caption-only Facebook mobile placement, offer and Install Now fixed."
+ },
+ "case_614": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_21",
+    "scope_id": "scope_1373"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_23",
+    "scope_id": "scope_1373",
+    "reason": "Eligible Greater London scope, but it is the animated-only purple graphic card (gift wording, 'Search Cadbury Secret Santa', shushing Santa) with no physical Postal Service sign and no presenter; binding 2026-12-10 live sign-off clears the live postal booth and says the animated-only card is not in this booking. The 2026-12-12 graphic-only switch is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_18",
+    "scope_id": "scope_1374",
+    "reason": "Ineligible scope: West Midlands/Android (eligible=0), not Greater London."
+   }
+  ],
+  "reference": "secret-santa-jeff-6s-1654608049659933.mp4 (ad_21): ~0.8s presenter appears in the booth under the physical 'Cadbury Secret Santa / Postal Service' sign; by 1.2s and through 2.0-4.0s he holds the purple gift message board reading 'Send a free gift secretly', with the Postal Service sign visible above throughout. Segment report for delivery_2363: 3.3-4.8s had 220 CTA clicks, the highest of its segments. Copy: 'What if you could send a free gift, in secret, to someone special? Look out for a poster near you…' CTA: Learn More.",
+  "element": "Live presenter in the postal booth with Postal Service sign and purple 'Send a free gift secretly' board",
+  "keep_cue": "In a shorter version keep both the physical 'Cadbury Secret Santa / Postal Service' sign and the presenter's purple 'Send a free gift secretly' message board visible together; do not crop to the presenter or board alone.",
+  "followup_change": "A/B test a shorter cut starting as the presenter raises/holds the purple board (~1.2s, trimming the blind opening and end card) versus the current 6s cut, holding Greater London audience, Instagram Reels placement, offer, caption and Learn More fixed, keeping sign and board in frame."
+ },
+ "case_625": {
+  "fundable": [
+   {
+    "ad_variant_id": "ad_76",
+    "scope_id": "scope_1375"
+   }
+  ],
+  "not_fundable": [
+   {
+    "ad_variant_id": "ad_75",
+    "scope_id": "scope_1375",
+    "reason": "Eligible Greater London scope, but fails both signed conditions in the binding 2026-04-23 sign-off: CTA is 'Learn More' not the direct-booking 'Book Now', and its artwork (discover-kangoo-28046608111677272.jpg) reads only 'RENAULT KANGOO VAN'/'KANGOO VAN' with no E-Tech Electric trim in the artwork itself — a caption mentioning Kangoo E-Tech does not establish trim. The 2026-04-25 consideration-slot note is future and ignored."
+   },
+   {
+    "ad_variant_id": "ad_169",
+    "scope_id": "scope_1376",
+    "reason": "Ineligible scope: West Midlands/Android (eligible=0), not Greater London; CTA is also 'See Details' and it reuses the generic 'RENAULT KANGOO VAN' artwork."
+   }
+  ],
+  "reference": "kangoo-electric-test-drive-958576530566999.jpg (ad_76): artwork itself is headed 'RENAULT KANGOO / E-TECH ELECTRIC' above the white van. Exact copy: 'Run a small fleet? Book a Kangoo E-Tech electric test drive with a participating Renault dealer and see how it fits your workday.' CTA: 'Book Now'. Contrast ad_75 artwork headed 'RENAULT / KANGOO VAN' with 'KANGOO VAN' plate and CTA 'Learn More'.",
+  "element": "Exact E-Tech Electric trim named in the artwork, with Book Now and participating-dealer invitation",
+  "keep_cue": "Future dealer-calendar artwork must carry the exact cue 'RENAULT KANGOO E-TECH ELECTRIC' in the artwork itself (not caption-only), alongside Book Now and the participating-dealer invitation.",
+  "followup_change": "A/B test adding a dealer-calendar date/availability badge to the artwork versus the current clean artwork, holding Greater London tradespeople audience, Google Display mobile placement, offer, copy and Book Now fixed, and keeping the 'RENAULT KANGOO E-TECH ELECTRIC' artwork heading unchanged."
+ }
+}
